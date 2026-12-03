@@ -1,0 +1,25 @@
+{
+  "info": {
+    "name": "App Employee - Ordenamiento",
+    "description": "Solicitud para listar empleados en orden alfabético por nombre.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar empleados ordenados por nombre (A-Z)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/employee/ordenados-por-nombre"
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8580",
+      "type": "string"
+    }
+  ]
+}

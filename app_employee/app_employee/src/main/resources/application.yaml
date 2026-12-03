@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: app_employee
+  datasource:
+    url: jdbc:mysql://localhost:3306/project_final
+    username: root
+    password: magd170401
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    show-sql: true

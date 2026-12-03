@@ -1,0 +1,25 @@
+package magd.app_employee.dto;
+
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+
+public record EmployeeRequest(
+    @NotBlank
+    String name,
+
+    @NotBlank
+    @Email
+    String email,
+
+    @NotBlank
+    String password,
+
+    @NotBlank
+    String phone,
+
+    @NotNull
+    Integer departament
+) {
+    
+}
